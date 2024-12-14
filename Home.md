@@ -1,4 +1,4 @@
-Welcome to the ECE-287-Project wiki!
+
 
 # An Implementation of Verilog to create Space Invaders on a De1-SoC. 
 
